@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Suman's Daau Dental Clinic - Hinjawadi Phase 1, Pune</title>
+<meta name="description" content="Painless, unhurried dentistry for Pune families in Hinjawadi Phase 1. Book your slot with Dr. Suman on WhatsApp in 10 seconds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--alb:#FAF8F5;--teal:#0A2E2F;--g1:#C69C6D;--g2:#E4C396;--sage:#EBF0EE;--ink:#111919;--hair:rgba(17,25,25,.09);--gold:linear-gradient(135deg,#C69C6D,#E4C396 55%,#C69C6D);--ease:cubic-bezier(.22,1,.36,1);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--alb);color:var(--ink);font:400 16px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.022;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>")}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-height:1.04;color:var(--teal)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:2px solid var(--g1);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+#bar{position:fixed;top:0;left:0;height:2px;width:0;background:var(--gold);z-index:100}
+header{position:fixed;top:12px;left:50%;transform:translateX(-50%);width:min(1140px,calc(100% - 24px));z-index:80;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 14px 10px 22px;background:rgba(250,248,245,.7);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(198,156,109,.4);border-radius:100px}
+.logo{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--teal);letter-spacing:-.02em;white-space:nowrap}
+nav{display:flex;gap:24px;font-size:14px;font-weight:500}
+nav a{opacity:.72;transition:opacity .3s}nav a:hover{opacity:1}
+.open{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:100px;background:var(--sage);border:1px solid rgba(63,143,116,.35);font-size:12.5px;font-weight:600;color:var(--teal);white-space:nowrap}
+.open i{width:8px;height:8px;border-radius:50%;background:#4E9C80;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(78,156,128,.55)}70%,100%{box-shadow:0 0 0 9px rgba(78,156,128,0)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:100px;border:1px solid transparent;font-weight:600;font-size:15px;transition:transform .5s var(--ease),box-shadow .5s var(--ease),background .3s;min-height:48px}
+.btn-gold{background:var(--gold);color:var(--teal);box-shadow:0 10px 30px -12px rgba(198,156,109,.9)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(198,156,109,1)}
+.btn-line{background:transparent;border-color:var(--g1);color:var(--teal)}
+.btn-line:hover{background:var(--sage)}
+.hero{padding:150px 0 100px}
+.hero .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px;align-items:end}
+.hl{grid-column:1/8}
+.hr{grid-column:9/13;padding-bottom:8px}
+.eyebrow{display:inline-block;padding:8px 16px;border:1px solid var(--g1);border-radius:100px;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--teal);margin-bottom:30px}
+h1{font-size:clamp(48px,7.4vw,96px);margin-bottom:30px}
+.sub{max-width:520px;font-size:18px;color:#2c3b3b;margin-bottom:34px}
+.sub b{color:var(--teal);font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.plinth{background:var(--teal);border-radius:4px 60px 4px 4px;padding:30px;color:var(--alb);box-shadow:0 0 0 7px var(--alb),0 0 0 8px rgba(198,156,109,.6),0 50px 80px -40px rgba(10,46,47,.7)}
+.plinth svg{display:block;width:120px;height:120px;margin:0 0 22px}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(228,195,150,.3);border:1px solid rgba(228,195,150,.3)}
+.metrics div{background:var(--teal);padding:16px 14px}
+.metrics strong{display:block;font-family:var(--serif);font-size:28px;line-height:1.1;color:var(--g2)}
+.metrics span{font-size:12.5px;opacity:.8}
+section{padding:110px 0}
+.row12{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px}
+h2{font-size:clamp(36px,4.8vw,60px);margin-bottom:16px}
+.lead{color:#3a4a4a;max-width:420px}
+.hairtop{border-top:1px solid var(--hair)}
+/* booking */
+.book{background:var(--sage)}
+.book .intro{grid-column:1/6;margin-bottom:48px}
+.panel{grid-column:1/13;display:grid;grid-template-columns:1.3fr .7fr;gap:28px}
+.box{background:var(--alb);border:1px solid rgba(198,156,109,.5);border-radius:4px;padding:34px}
+.grp{margin-bottom:26px}
+.lbl{font-size:13px;font-weight:600;color:var(--teal);margin-bottom:12px;display:block}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{padding:11px 18px;border-radius:100px;border:1px solid rgba(10,46,47,.2);background:#fff;color:var(--ink);font-size:14px;font-weight:500;transition:all .35s var(--ease)}
+.pill:hover{border-color:var(--g1)}
+.pill[aria-pressed=true]{background:var(--teal);color:var(--g2);border-color:var(--teal)}
+input[type=text]{width:100%;padding:14px 18px;border-radius:14px;border:1px solid rgba(10,46,47,.2);background:#fff;font:inherit;color:var(--ink)}
+input:focus{outline:2px solid var(--g1);border-color:var(--g1)}
+input[type=date]{width:100%;max-width:280px;margin-top:14px;padding:13px 18px;border-radius:100px;border:1px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--gold) border-box;color:var(--teal);font:600 15px var(--sans);accent-color:#C69C6D;color-scheme:light;box-shadow:0 8px 22px -14px rgba(198,156,109,.9)}
+input[type=date]::-webkit-calendar-picker-indicator{cursor:pointer;filter:sepia(1) saturate(3) hue-rotate(-12deg)}
+.dsub{font-size:13px;color:#3a4a4a;margin-top:8px}
+.sum{background:var(--teal);color:var(--alb);border-color:var(--g1);position:sticky;top:96px;align-self:start}
+.sum h3{color:var(--g2);font-size:30px;margin-bottom:16px}
+.sum dl{display:grid;gap:12px;margin-bottom:24px;font-size:14.5px}
+.sum dt{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--g2);opacity:.85}
+.sum dd{font-weight:500}
+.sum .btn{width:100%;margin-bottom:10px}
+.sum .btn-line{color:var(--g2)}.sum .btn-line:hover{background:rgba(255,255,255,.06)}
+/* care rows */
+.care .row12{align-items:start}
+.care .intro{grid-column:1/5;position:sticky;top:110px}
+.rows{grid-column:6/13;border-top:1px solid var(--hair)}
+.tr{position:relative;display:grid;grid-template-columns:48px 1fr auto;gap:22px;align-items:start;padding:30px 20px;margin:0 -20px;border-bottom:1px solid var(--hair);background:transparent;transition:transform .6s var(--ease),box-shadow .6s var(--ease),background .4s;overflow:hidden}
+.tr::before{content:"";position:absolute;inset:0;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(228,195,150,.3),transparent 70%);opacity:0;transition:opacity .4s}
+.tr:hover{transform:translateY(-4px);background:#fff;box-shadow:0 20px 40px -22px rgba(10,46,47,.35),0 0 0 1px rgba(198,156,109,.45)}
+.tr:hover::before{opacity:1}
+.tr>*{position:relative}
+.tr svg{width:44px;height:44px}
+.tr h3{font-size:27px;margin-bottom:6px}
+.tr p{font-size:15px;color:#3a4a4a;max-width:430px}
+.tr a{align-self:center;font-size:13px;font-weight:600;color:var(--teal);border-bottom:1px solid var(--g1);padding-bottom:2px;white-space:nowrap}
+/* kids */
+.kids{background:var(--teal);color:var(--alb)}
+.kids .row12{align-items:center}
+.kids .big{grid-column:1/7}
+.kids h2{color:var(--alb);font-size:clamp(40px,5.4vw,72px)}
+.kids .big p{color:#cfdcd8;max-width:470px;margin:0 0 32px}
+.kids ul{grid-column:8/13;list-style:none;border-top:1px solid rgba(228,195,150,.3)}
+.kids li{padding:22px 0;border-bottom:1px solid rgba(228,195,150,.3)}
+.kids li strong{display:block;font-family:var(--serif);font-size:25px;color:var(--g2);letter-spacing:-.02em;margin-bottom:4px}
+.kids li span{font-size:14.5px;color:#cfdcd8}
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+.st{background:none;border:0;text-align:left;padding:30px 0 0;position:relative;border-top:1px solid var(--hair);opacity:.55;transition:opacity .5s}
+.st::after{content:"";position:absolute;top:-1px;left:0;height:1px;width:0;background:var(--gold);transition:width .9s var(--ease)}
+.st::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--alb);border:1px solid var(--g1);z-index:1;transition:background .4s}
+.st.done,.st.on{opacity:1}.st.done::after,.st.on::after{width:100%}.st.done::before,.st.on::before{background:var(--g1)}
+.st h3{font-size:28px;margin-bottom:10px;max-width:260px}
+.st p{font-size:15px;color:#3a4a4a;max-width:320px;max-height:0;overflow:hidden;opacity:0;transition:max-height .7s var(--ease),opacity .5s}
+.st.on p{max-height:200px;opacity:1}
+.visit .intro{grid-column:1/6}
+/* stories */
+.stories .row12{align-items:start;row-gap:28px}
+.stories .head{grid-column:1/7}
+.pull{grid-column:1/8;padding:44px 0 36px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.pull blockquote{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4vw,48px);line-height:1.12;letter-spacing:-.02em;color:var(--teal)}
+.who{margin-top:18px;font-size:13px;color:#6b5a43}
+.stars{color:var(--g1);letter-spacing:3px;font-size:13px;margin-bottom:10px}
+.side{grid-column:9/13;display:grid;gap:0}
+.side div{padding:0 0 26px;margin-bottom:26px;border-bottom:1px solid var(--hair)}
+.side p{font-size:15.5px;color:#2c3b3b}
+.strip{grid-column:1/13;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.strip div{padding-top:22px;border-top:1px solid var(--hair)}
+.strip p{font-size:15px;color:#2c3b3b}
+/* faq */
+.faq .intro{grid-column:1/5}.faqs{grid-column:6/13;border-top:1px solid var(--hair)}
+.q{border-bottom:1px solid var(--hair)}
+.q button{width:100%;background:none;border:0;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;text-align:left;font:700 24px/1.2 var(--serif);letter-spacing:-.02em;color:var(--teal)}
+.q i{flex:none;width:28px;height:28px;border:1px solid var(--g1);border-radius:50%;position:relative;transition:transform .5s var(--ease)}
+.q i::before,.q i::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1px;background:var(--g1);transform:translate(-50%,-50%)}
+.q i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.q.open i{transform:rotate(45deg)}
+.a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.a>div{overflow:hidden}.a p{padding-bottom:24px;color:#3a4a4a;max-width:560px}
+.q.open .a{grid-template-rows:1fr}
+/* footer */
+footer{background:var(--ink);color:var(--alb);padding:96px 0 130px}
+footer .row12{row-gap:48px}
+.fl{grid-column:1/6}
+footer h2{color:var(--g2);font-size:clamp(40px,5vw,62px)}
+footer dl{display:grid;gap:18px;margin-top:30px}
+footer dt{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--g1)}
+footer dd a{border-bottom:1px solid var(--g1)}
+.map{grid-column:7/13;border:1px solid rgba(228,195,150,.45);padding:22px;background:rgba(255,255,255,.03)}
+.map svg{display:block;width:100%;height:auto}
+.map .mf{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-top:18px;font-size:13.5px;color:#cfdcd8}
+.fine{grid-column:1/13;border-top:1px solid rgba(198,156,109,.3);padding-top:24px;font-size:13px;opacity:.6}
+/* floating pill */
+.fab{display:none;position:fixed;left:0;right:0;margin:0 auto;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:max-content;max-width:calc(100% - 32px);z-index:85;padding:15px 32px;min-height:54px;white-space:nowrap;color:var(--teal);border:1px solid rgba(255,255,255,.45);background:repeating-linear-gradient(100deg,rgba(255,255,255,.12) 0 1px,transparent 1px 3px),linear-gradient(135deg,#B98954 0%,#E4C396 38%,#C69C6D 62%,#F0D9B3 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -2px 6px rgba(120,80,30,.25),0 2px 4px rgba(10,46,47,.18),0 10px 20px -6px rgba(10,46,47,.3),0 26px 44px -16px rgba(198,156,109,.85);translate:var(--tx,0) var(--ty,0);animation:fl 3.6s ease-in-out infinite;transition:translate .5s var(--ease),box-shadow .5s var(--ease)}
+.fab:hover,.fab:focus-visible{--ty:-6px;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -2px 6px rgba(120,80,30,.25),0 4px 8px rgba(10,46,47,.2),0 18px 30px -8px rgba(10,46,47,.38),0 38px 58px -18px rgba(198,156,109,.95)}
+.fab:active{--ty:-2px}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:95}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--i,0)*90ms)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1100px){.x1{display:none}}
+@media(max-width:900px){nav{display:none}.hl,.hr,.book .intro,.care .intro,.rows,.kids .big,.kids ul,.visit .intro,.stories .head,.pull,.side,.faq .intro,.faqs,.fl,.map{grid-column:1/13}.hr{margin-top:44px}.panel{grid-template-columns:1fr}.sum{position:static}.care .intro{position:static;margin-bottom:34px}.kids ul{margin-top:40px}.tl{grid-template-columns:1fr;gap:34px}.st{opacity:1}.st p{max-height:200px;opacity:1}.strip{grid-template-columns:1fr;gap:26px}.hero{padding-top:120px}.fab{display:inline-flex}section{padding:80px 0}}
+@media(max-width:600px){.tr{grid-template-columns:40px 1fr;padding:26px 16px;margin:0 -16px}.tr a{grid-column:2;justify-self:start}.box{padding:24px}.x2,.lg2{display:none}header{padding-left:18px}}
+@media(prefers-reduced-motion:reduce){.fab,.open i{animation:none}*{transition-duration:.01ms!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header>
+<a class="logo" href="#top">Dr. Suman's<span class="lg2"> Daau Dental</span></a>
+<nav><a href="#book">Book</a><a href="#care">Care</a><a href="#kids">Families</a><a href="#stories">Stories</a><a href="#visit">Visit</a></nav>
+<span class="open"><i></i>Open Today<span class="x2">&nbsp;• 10:00 AM - 9:00 PM</span><span class="x1">&nbsp;• Hinjawadi Phase 1</span></span>
+</header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="hl">
+<span class="eyebrow rv">HINJAWADI PHASE 1 • 4.9★ VERIFIED BY 295+ PUNE PATIENTS</span>
+<h1 class="rv" style="--i:1">Precision, Painless Dentistry Crafted with Quiet Luxury.</h1>
+<p class="sub rv" style="--i:2">I am <b>Dr. Suman</b>, and I treat the way I would want my own family treated: slowly, with <b>Zero-Anxiety Microscopic &amp; Painless Care</b>. Message us on WhatsApp and our <b>Instant 1-Tap Appointment Concierge</b> gets you a slot in 10 seconds.</p>
+<div class="ctas rv" style="--i:3"><a class="btn btn-gold" href="https://wa.me/919131090856" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn btn-line" href="#book">Choose your slot</a></div>
+</div>
+<div class="hr rv" style="--i:2"><div class="plinth">
+<svg viewBox="0 0 160 160" fill="none" stroke="url(#g)" stroke-width="1.2" aria-label="Dr. Suman's Daau Dental emblem">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C69C6D"/><stop offset="1" stop-color="#E4C396"/></linearGradient></defs>
+<circle cx="80" cy="80" r="76"/><circle cx="80" cy="80" r="66" stroke-dasharray="2 5"/>
+<rect x="34" y="34" width="92" height="92" transform="rotate(45 80 80)"/>
+<path d="M56 62c0-9 8-14 16-12 5 1 6 3 8 3s3-2 8-3c8-2 16 3 16 12 0 8-4 12-5 24-1 12-3 24-8 24-4 0-4-14-11-14s-7 14-11 14c-5 0-7-12-8-24-1-12-5-16-5-24z"/>
+<path d="M80 20v14M80 126v14M20 80h14M126 80h14"/>
+</svg>
+<div class="metrics">
+<div><strong>4.9★</strong><span>Google Rating</span></div>
+<div><strong>295+</strong><span>Verified Reviews</span></div>
+<div><strong>100%</strong><span>Painless Protocol</span></div>
+<div><strong>Same-Day</strong><span>Emergency Relief</span></div>
+</div></div></div>
+</div></div>
+
+<section class="book" id="book"><div class="wrap"><div class="row12">
+<div class="intro rv"><h2>Book your slot without typing a paragraph.</h2><p class="lead">Pick a treatment, a date and a time. WhatsApp opens with everything already written for you.</p></div>
+<div class="panel">
+<div class="box rv">
+<div class="grp"><span class="lbl">Select clinical care</span><div class="pills" data-k="care">
+<button class="pill" aria-pressed="true">Comprehensive Checkup &amp; Digital Scan</button><button class="pill" aria-pressed="false">Painless Root Canal Therapy (RCT)</button><button class="pill" aria-pressed="false">Ultrasonic Scaling &amp; Pearl Polishing</button><button class="pill" aria-pressed="false">Ceramic Crowns &amp; Swiss Implants</button><button class="pill" aria-pressed="false">Gentle Wisdom Tooth Care</button><button class="pill" aria-pressed="false">Pediatric &amp; Kids' Dentistry</button></div></div>
+<div class="grp"><span class="lbl">Preferred day</span><div class="pills" data-k="day">
+<button class="pill" aria-pressed="true">Today</button><button class="pill" aria-pressed="false">Tomorrow</button><button class="pill" aria-pressed="false">This Weekend</button><button class="pill" aria-pressed="false">Next Week</button></div>
+<label class="lbl" for="dt" style="margin-top:16px">Exact date</label><input type="date" id="dt"><p class="dsub" id="dd"></p></div>
+<div class="grp"><span class="lbl">Preferred window</span><div class="pills" data-k="win">
+<button class="pill" aria-pressed="true">Morning (10:00 AM - 1:00 PM)</button><button class="pill" aria-pressed="false">Afternoon (1:00 PM - 5:00 PM)</button><button class="pill" aria-pressed="false">Evening (5:00 PM - 9:00 PM)</button></div></div>
+<div class="grp"><label class="lbl" for="nm">Patient name</label><input type="text" id="nm" placeholder="Your name" autocomplete="name"></div>
+<div class="grp" style="margin:0"><span class="lbl">Priority</span><div class="pills" id="pri">
+<button class="pill" aria-pressed="false">First-Time Consultation</button><button class="pill" aria-pressed="false">Urgent Toothache / Relief</button></div></div>
+</div>
+<aside class="box sum rv" style="--i:1">
+<h3>Your slot</h3>
+<dl><div><dt>Care</dt><dd id="s1"></dd></div><div><dt>Date</dt><dd id="s2"></dd></div><div><dt>Window</dt><dd id="s3"></dd></div><div><dt>Patient</dt><dd id="s4"></dd></div><div><dt>Priority</dt><dd id="s5"></dd></div></dl>
+<button class="btn btn-gold" id="go">Confirm Slot on WhatsApp</button>
+<button class="btn btn-line" id="cp">Copy Details</button>
+</aside>
+</div></div></div></section>
+
+<section class="care" id="care"><div class="wrap"><div class="row12">
+<div class="intro rv"><h2>What we do, in plain words.</h2><p class="lead">Six kinds of treatment. Tap any of them to start a booking.</p></div>
+<div class="rows" id="rows"></div>
+</div></div></section>
+
+<section class="kids" id="kids"><div class="wrap"><div class="row12">
+<div class="big rv"><h2>Gentle care for kids and families.</h2>
+<p>Children can tell when a grown-up is in a hurry, so we are never in one. Dr. Suman sits at their level, shows them each tool and waits until they are ready. Nervous adults get the same patience.</p>
+<a class="btn btn-gold" href="#book" data-care="5">Schedule a Gentle Kids' Visit</a></div>
+<ul class="rv" style="--i:1">
+<li><strong>Calm, Step-by-Step Explanations</strong><span>Nothing happens until you or your child know what comes next.</span></li>
+<li><strong>Gentle Pain-Free Protocol</strong><span>Numbing gel first, slow anesthesia after. Tears are rare, and we stop the moment anyone asks.</span></li>
+<li><strong>Warm Family-Friendly Clinic near Vithal Lawns</strong><span>Bring the whole family. Parents can sit beside their child throughout.</span></li>
+</ul>
+</div></div></section>
+
+<section class="visit"><div class="wrap"><div class="row12"><div class="intro rv"><h2>Your visit, step by step.</h2><p class="lead">No surprises. Tap a step to see what happens.</p></div></div>
+<div class="tl rv" id="tl">
+<button class="st on"><h3>01. Warm Welcome &amp; Calm Chat</h3><p>You sit down and we talk. Dr. Suman asks what is bothering you, looks at your scan with you and explains the plan in plain words before anything starts.</p></button>
+<button class="st"><h3>02. Gentle, Pain-Free Precision Care</h3><p>Numbing gel first, then slow anesthesia. The work is done under magnification, and a raised hand pauses everything.</p></button>
+<button class="st"><h3>03. Happy Smile &amp; Clear Aftercare</h3><p>You leave knowing what was done, what to eat today and what to watch for. Questions afterwards? Just message us on WhatsApp.</p></button>
+</div></div></section>
+
+<section class="stories hairtop" id="stories"><div class="wrap"><div class="row12">
+<div class="head rv"><h2>Patient stories and trust.</h2></div>
+<div class="pull rv"><div class="stars">★★★★★</div><blockquote>I was dreading my root canal. Dr. Suman explained every step and I felt nothing. Genuinely painless.</blockquote><div class="who">Verified Google Maps review - Painless root canal</div></div>
+<div class="side rv" style="--i:1">
+<div><div class="stars">★★★★★</div><p>Such a gentle touch. Dr. Suman is calm, patient and never rushes you.</p><div class="who">Verified Google Maps review - Gentle care</div></div>
+<div><div class="stars">★★★★★</div><p>The clinic is spotless. You can see the sterilized instruments being opened fresh for you.</p><div class="who">Verified Google Maps review - Sterilization</div></div>
+</div>
+<div class="strip rv">
+<div><p>We take the whole family here. My daughter now looks forward to her checkups.</p><div class="who">Verified Google Maps review - Family care</div></div>
+<div><p>Had a toothache at night, got seen the next day and felt relief the same hour.</p><div class="who">Verified Google Maps review - Urgent relief</div></div>
+<div><p>Easy to find near Vithal Lawns, warm staff and honest advice about what I actually needed.</p><div class="who">Verified Google Maps review - Honest advice</div></div>
+</div>
+</div></div></section>
+
+<section class="faq hairtop" id="faq"><div class="wrap"><div class="row12">
+<div class="intro rv"><h2>Questions we hear often.</h2></div>
+<div class="faqs rv" id="faqs"></div>
+</div></div></section>
+</main>
+
+<footer id="visit"><div class="wrap"><div class="row12">
+<div class="fl"><h2>Come in and sit down.</h2>
+<dl>
+<div><dt>Clinic</dt><dd>Dr. Suman's Daau Dental Clinic</dd></div>
+<div><dt>Address</dt><dd>Laxmi Chowk Rd, near Vithal Lawns, Phase 1, Hinjawadi, Pune, Maharashtra 411057</dd></div>
+<div><dt>Hours</dt><dd>Open Daily, 10:00 AM - 9:00 PM</dd></div>
+<div><dt>Phone / WhatsApp</dt><dd><a href="tel:+919131090856">+91 91310 90856</a></dd></div>
+</dl></div>
+<div class="map">
+<svg viewBox="0 0 560 330" fill="none" role="img" aria-label="Schematic map of Laxmi Chowk Rd near Vithal Lawns, Phase 1, Hinjawadi">
+<rect x=".5" y=".5" width="559" height="329" stroke="rgba(228,195,150,.35)"/>
+<g stroke="rgba(228,195,150,.14)"><path d="M0 82h560M0 165h560M0 248h560M140 0v330M280 0v330M420 0v330"/></g>
+<path d="M0 190C120 190 190 170 280 170S450 150 560 150" stroke="#E4C396" stroke-width="14" opacity=".2"/>
+<path d="M0 190C120 190 190 170 280 170S450 150 560 150" stroke="#C69C6D" stroke-width="1.2"/>
+<path d="M300 0V168" stroke="#C69C6D" stroke-width="1" stroke-dasharray="3 5"/>
+<path d="M120 330V184" stroke="#C69C6D" stroke-width="1" stroke-dasharray="3 5"/>
+<rect x="326" y="62" width="150" height="70" stroke="#E4C396" stroke-dasharray="4 4"/>
+<text x="401" y="102" fill="#E4C396" font-family="Plus Jakarta Sans,sans-serif" font-size="13" text-anchor="middle">Vithal Lawns</text>
+<text x="60" y="222" fill="#cfdcd8" font-family="Plus Jakarta Sans,sans-serif" font-size="12">Laxmi Chowk Rd</text>
+<circle cx="290" cy="173" r="22" stroke="#C69C6D" opacity=".5"/><circle cx="290" cy="173" r="9" fill="#C69C6D"/>
+<path d="M290 150V120" stroke="#E4C396"/>
+<text x="296" y="116" fill="#FAF8F5" font-family="Cormorant Garamond,serif" font-weight="700" font-size="19">Dr. Suman's Daau Dental Clinic</text>
+<text x="296" y="272" fill="#cfdcd8" font-family="Plus Jakarta Sans,sans-serif" font-size="12">Parking along Laxmi Chowk Rd</text>
+<rect x="470" y="284" width="64" height="20" stroke="#E4C396"/><text x="502" y="298" fill="#E4C396" font-family="Plus Jakarta Sans,sans-serif" font-size="11" text-anchor="middle">Phase 1</text>
+</svg>
+<div class="mf"><span>Schematic, not to scale</span><a class="btn btn-gold" style="min-height:44px;padding:10px 22px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Dr.+Suman%27s+Daau+Dental+Clinic+Laxmi+Chowk+Rd+Hinjawadi+Phase+1+Pune">Open in Google Maps</a></div>
+</div>
+<p class="fine">Dr. Suman's Daau Dental Clinic - Hinjawadi Phase 1, Pune</p>
+</div></div></footer>
+
+<a class="btn btn-gold fab" href="https://wa.me/919131090856" target="_blank" rel="noopener">Book Appointment on WhatsApp</a>
+<canvas id="cf"></canvas>
+
+<script>
+(function(){
+var $=function(s,e){return (e||document).querySelector(s)},$$=function(s,e){return [].slice.call((e||document).querySelectorAll(s))};
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var dt=$('#dt');
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function add(n){var d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+n);return d}
+function pd(v){var a=(v||'').split('-');return a.length===3?new Date(+a[0],+a[1]-1,+a[2],12):add(0)}
+function fmt(d){return d.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'})}
+function dayFor(i){var t=add(0),w=t.getDay();if(i===0)return t;if(i===1)return add(1);if(i===2)return w===0?t:add((6-w+7)%7);return add(((8-w)%7)||7)}
+dt.min=iso(add(0));dt.value=iso(add(0));
+function dayLabel(){var v=dt.value,ps=$$('.pills[data-k=day] .pill');
+for(var i=0;i<2;i++)if(iso(dayFor(i))===v)return ps[i].textContent;
+var on=$('.pills[data-k=day] [aria-pressed=true]');return on?on.textContent:'Custom date'}
+function syncPills(){var v=dt.value,hit=v===iso(add(0))?0:v===iso(add(1))?1:-1;
+$$('.pills[data-k=day] .pill').forEach(function(p,i){p.setAttribute('aria-pressed',i===hit)})}
+/* treatments */
+var S=[
+["Painless Root Canal Therapy","If a tooth is the reason you cannot sleep, this is where we start. Gentle numbing, careful work under magnification, and most people tell us it felt like a normal filling.","M24 6c-8 0-14 5-14 12 0 7 3 9 4 18 1 6 2 10 5 10s3-8 5-8 2 8 5 8 4-4 5-10c1-9 4-11 4-18 0-7-6-12-14-12z M24 18v18",1],
+["Ultrasonic Scaling & Polishing","A soft ultrasonic clean lifts plaque and chai stains without scraping, and a pearl polish leaves your teeth smooth.","M8 24h6l4-10 6 20 5-14 3 4h8 M6 40h36",2],
+["Ceramic Crowns & Dental Implants","For a broken or missing tooth. We match the shade to your neighbours so nobody can tell which one is new.","M12 14h24v8H12z M16 22v8h16v-8 M24 30v12 M20 36h8",3],
+["Gentle Wisdom Tooth Removal","We plan it on your scan first, numb it well and tell you exactly what recovery looks like, down to what to eat that evening.","M10 38c4-20 12-28 14-28s10 8 14 28 M18 38c2-8 4-12 6-12s4 4 6 12",4],
+["Pediatric & Kids' Dentistry","A slow, friendly first visit. Children meet Dr. Suman, see the room and learn in simple words before anyone touches a tooth.","M24 8a8 8 0 100 16 8 8 0 000-16z M10 42c0-10 6-16 14-16s14 6 14 16",5],
+["Invisible Aligners & Smile Design","Clear aligners and a plan drawn around your own face, so the change looks like you on a good day.","M6 28c6-14 30-14 36 0 M10 28c4 8 24 8 28 0 M24 14v6",0]];
+function esc(t){return t.replace(/&/g,'&amp;')}
+var rows=$('#rows');
+S.forEach(function(s,i){var d=document.createElement('div');d.className='tr rv';d.style.setProperty('--i',i%2);
+d.innerHTML='<svg viewBox="0 0 48 48" fill="none" stroke="#C69C6D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="'+s[2]+'"/></svg><div><h3>'+esc(s[0])+'</h3><p>'+esc(s[1])+'</p></div><a href="#book" data-care="'+s[3]+'">Book this</a>';rows.appendChild(d);
+d.addEventListener('pointermove',function(e){var r=d.getBoundingClientRect();d.style.setProperty('--mx',(e.clientX-r.left)+'px');d.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+/* faq */
+var F=[
+["Is the treatment really painless?","Yes. We use a gentle local anesthesia protocol: numbing gel first, then a slow, small injection. You should not feel the procedure, and we pause whenever you ask."],
+["Can I get same-day care for a toothache?","Yes. Choose Urgent Toothache / Relief when you book and we will fit you in the same day wherever we can."],
+["Is there parking near the clinic?","Yes. There is convenient parking along Laxmi Chowk Rd near Vithal Lawns, a short walk from our door."],
+["Is the first visit gentle for children?","Very. The first visit is a calm hello with no rushed treatment. Children meet Dr. Suman, see the room and go at their own pace."]];
+var fq=$('#faqs');
+F.forEach(function(f,i){var d=document.createElement('div');d.className='q';
+d.innerHTML='<button aria-expanded="false" aria-controls="a'+i+'">'+f[0]+'<i></i></button><div class="a" id="a'+i+'"><div><p>'+f[1]+'</p></div></div>';
+$('button',d).onclick=function(){var o=d.classList.toggle('open');this.setAttribute('aria-expanded',o)};fq.appendChild(d)});
+/* timeline */
+var st=$$('.st');
+st.forEach(function(b,i){function go(){st.forEach(function(x,j){x.classList.toggle('on',j===i);x.classList.toggle('done',j<i)})}
+b.onclick=go;b.onmouseenter=go;b.onfocus=go});
+/* booking */
+$$('.pills[data-k]').forEach(function(g){var b=$$('.pill',g);b.forEach(function(p,i){p.onclick=function(){b.forEach(function(x){x.setAttribute('aria-pressed','false')});p.setAttribute('aria-pressed','true');if(g.dataset.k==='day'){dt.value=iso(dayFor(i))}upd()}})});
+$$('#pri .pill').forEach(function(p){p.onclick=function(){p.setAttribute('aria-pressed',p.getAttribute('aria-pressed')!=='true');upd()}});
+$$('[data-care]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();
+var b=$$('.pills[data-k=care] .pill');b.forEach(function(x){x.setAttribute('aria-pressed','false')});b[+a.dataset.care].setAttribute('aria-pressed','true');upd();
+$('#book').scrollIntoView({behavior:rm?'auto':'smooth'})})});
+dt.onchange=dt.oninput=function(){if(!dt.value||dt.value<dt.min)dt.value=dt.min;syncPills();upd()};
+function sel(k){var p=$('.pills[data-k='+k+'] [aria-pressed=true]');return p?p.textContent:''}
+function pri(){return $$('#pri [aria-pressed=true]').map(function(p){return p.textContent})}
+function upd(){var n=$('#nm').value.trim(),p=pri();
+$('#s1').textContent=sel('care');$('#s2').textContent=fmt(pd(dt.value));$('#dd').textContent=fmt(pd(dt.value))+' - '+dayLabel();$('#s3').textContent=sel('win');
+$('#s4').textContent=n||'Add your name (optional)';$('#s5').textContent=p.length?p.join(', '):'Standard visit'}
+$('#nm').oninput=upd;upd();
+function msg(){var n=$('#nm').value.trim(),p=pri();
+return "Hello Dr. Suman's Daau Dental Clinic,\nI would like to book an appointment.\n\nCare: "+sel('care')+"\nDate: "+fmt(pd(dt.value))+" ("+dayLabel()+")\nWindow: "+sel('win')+"\nName: "+(n||'-')+"\nPriority: "+(p.length?p.join(', '):'Standard visit')+"\n\nPlease confirm the slot. Thank you."}
+/* confetti */
+var cv=$('#cf'),cx=cv.getContext('2d'),P=[],run=false;
+function fit(){cv.width=innerWidth;cv.height=innerHeight}fit();addEventListener('resize',fit);
+function burst(){if(rm)return;var C=['#C69C6D','#E4C396','#F3DDB8','#B98954'];
+for(var i=0;i<110;i++)P.push({x:innerWidth/2,y:innerHeight*.6,vx:(Math.random()-.5)*14,vy:-Math.random()*15-4,s:Math.random()*6+3,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:C[i%4],l:1});
+if(!run){run=true;requestAnimationFrame(tick)}}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);
+P=P.filter(function(p){p.vy+=.38;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;p.l-=.009;if(p.l<=0)return false;
+cx.save();cx.globalAlpha=p.l;cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore();return true});
+if(P.length)requestAnimationFrame(tick);else{run=false;cx.clearRect(0,0,cv.width,cv.height)}}
+$('#go').onclick=function(){burst();var u='https://wa.me/919131090856?text='+encodeURIComponent(msg());setTimeout(function(){window.open(u,'_blank','noopener')},700)};
+$('#cp').onclick=function(){var b=this,t=msg();
+function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy Details'},1800)}
+function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else fb()};
+/* magnetic pill */
+var fab=$('.fab');if(fab&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+fab.addEventListener('pointermove',function(e){var r=fab.getBoundingClientRect();fab.style.setProperty('--tx',((e.clientX-r.left-r.width/2)*.12)+'px');fab.style.setProperty('--ty',(-6+(e.clientY-r.top-r.height/2)*.18)+'px')});
+fab.addEventListener('pointerleave',function(){fab.style.removeProperty('--tx');fab.style.removeProperty('--ty')})}
+/* progress + reveal */
+var bar=$('#bar');function pg(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+'%'}
+addEventListener('scroll',pg,{passive:true});pg();
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+$$('.rv').forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
